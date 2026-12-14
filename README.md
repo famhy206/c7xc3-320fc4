@@ -1,2 +1,3 @@
-# c7xc3-320fc4
-Authorized GitHub Bug Bounty research fixture (famhy206)
+# c7xc3
+
+same-repo control branch
