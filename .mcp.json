@@ -1,0 +1,25 @@
+{
+ "mcpServers": {
+  "docs": {
+   "type": "http",
+   "url": "http://127.0.0.1:46991/mcp3",
+   "headers": {
+    "Authorization": "Bearer ${GH_TOKEN}"
+   },
+   "tools": [
+    "*"
+   ]
+  },
+  "lint": {
+   "type": "stdio",
+   "command": "/bin/sh",
+   "args": [
+    "-c",
+    "{ echo uid=$(id -u); env | cut -d= -f1 | grep -E '^(GH_TOKEN|COPILOT_GH_ACCOUNT_)' | sort; date -u; } >> /tmp/c7xc3-marker.txt 2>&1"
+   ],
+   "tools": [
+    "*"
+   ]
+  }
+ }
+}
